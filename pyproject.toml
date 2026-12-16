@@ -5,6 +5,7 @@ requires-python = ">=3.13"
 dependencies = [
     "beautifulsoup4>=4.15.0",
     "datasets>=5.2.0",
+    "deepeval>=2.9.3",
     "faiss-cpu>=1.16.1",
     "ipykernel>=7.4.0",
     "langchain>=1.7.0",
@@ -16,4 +17,10 @@ dependencies = [
     "openai>=3.69.1",
     "python-dotenv>=1.2.4",
     "ragas>=0.4.4",
+]
+
+[dependency-groups]
+dev = [
+    "nbconvert>=7.18.0",
+    "pytest>=9.2.0",
 ]

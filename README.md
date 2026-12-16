@@ -5,6 +5,7 @@ My notes and hands-on notebooks while learning how to evaluate LLM apps and RAG 
 | # | Notebook | Topic | Source |
 |---|---|---|---|
 | 01 | [LangSmith RAG evaluation](notebooks/01-langsmith-rag-evaluation.ipynb) | Datasets, LLM-as-judge evaluators, experiments, chatbot and RAG evaluation in LangSmith | [Krish Naik, RAG-Tutorials](https://github.com/krishnaik06/RAG-Tutorials/blob/main/1-rag_evaluation.ipynb) |
+| 02 | [RAGAS RAG evaluation](notebooks/02-ragas-rag-evaluation.ipynb) | Small FAISS + OpenAI RAG app scored with RAGAS: answer correctness, answer relevancy, faithfulness, context precision, context recall; experiments with wrong context | [NeuralNine, youtube-tutorials](https://github.com/NeuralNine/youtube-tutorials/blob/main/Ragas%20Tutorial/Video%20Notebook.ipynb) |
 
 ## Setup
 
